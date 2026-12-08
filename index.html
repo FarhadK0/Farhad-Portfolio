@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Farhad Kishwar’s portfolio of data analysis, machine learning and full-stack projects.">
+  <meta name="theme-color" content="#111416">
+  <title>Farhad Kishwar | Data & Software Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="motion.js"></script>
+  <script defer src="dialogs.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top">Farhad Kishwar<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+      <button class="motion-button" type="button" aria-pressed="false" hidden>Pause motion</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title" data-motion>
+      <div class="hero-copy">
+        <h1 id="hero-title">
+          <span class="hero-line">Build for the web.</span>
+          <span class="hero-line hero-line-accent">Make data useful.</span>
+        </h1>
+        <p>A website that makes a strong first impression. An app that makes a daily task easier. A dashboard that shows what matters. I build for what people need to do next.</p>
+        <div class="hero-actions">
+          <a class="hero-link" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <button class="hero-about" type="button" data-open-dialog aria-haspopup="dialog" aria-controls="work-profile">About my work</button>
+        </div>
+      </div>
+      <!-- Three perpendicular rings surround a rotating six-face cube. -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="instrument">
+          <div class="orbit-system">
+            <div class="orbit orbit-x"></div>
+            <div class="orbit orbit-y"></div>
+            <div class="orbit orbit-z"></div>
+          </div>
+          <div class="cube">
+            <i class="front"></i><i class="back"></i><i class="left"></i>
+            <i class="right"></i><i class="top"></i><i class="bottom"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fraud" id="work" aria-labelledby="fraud-title" data-motion>
+      <div class="section-inner fraud-layout">
+        <div class="fraud-copy">
+          <p class="category">MSc project · Machine learning</p>
+          <h2 id="fraud-title">Spot the fraud<span>.</span></h2>
+          <p>Can a machine learning model spot suspicious transactions? This project compares three approaches and presents their results in an interactive dashboard.</p>
+          <button class="read-more" type="button" data-open-dialog aria-label="Read more about Fraud Detection with Apache Spark" aria-haspopup="dialog" aria-controls="fraud-details">Read more <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="fraud-stage">
+          <div class="fraud-stack">
+            <div class="fraud-layer layer-rear" aria-hidden="true"></div>
+            <div class="fraud-layer layer-middle" aria-hidden="true"></div>
+            <a class="image-link fraud-image" href="assets/fraud.png" aria-label="Enlarge the fraud detection dashboard">
+              <img src="assets/fraud.png" alt="Streamlit dashboard for the Apache Spark fraud detection project" width="495" height="707" loading="lazy">
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="expense" aria-labelledby="expense-title" data-motion>
+      <div class="section-inner expense-layout">
+        <div class="expense-heading">
+          <p class="category">BSc final-year project · Full stack</p>
+          <h2 id="expense-title">Where did the<br>money go?</h2>
+        </div>
+        <div class="expense-description">
+          <p>Smart Expense Tracker brings income, spending and budgets into one dashboard so users can see where their money goes.</p>
+          <button class="read-more" type="button" data-open-dialog aria-label="Read more about Smart Expense Tracker" aria-haspopup="dialog" aria-controls="expense-details">Read more <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="expense-stage">
+          <div class="monitor">
+            <a class="image-link expense-image" href="assets/expense.png" aria-label="Enlarge the Smart Expense Tracker dashboard">
+              <img src="assets/expense.png" alt="Expense tracker dashboard with balances, a spending timeline and a category breakdown" width="1612" height="1196" loading="lazy">
+            </a>
+            <div class="monitor-edge" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="crime" aria-labelledby="crime-title" data-motion>
+      <div class="section-inner crime-layout">
+        <figure class="crime-figure">
+          <a class="image-link notebook" href="assets/crime.png" aria-label="Enlarge the crime analysis notebook screenshot">
+            <img src="assets/crime.png" alt="Notebook output showing a grouped bar chart of crime types by county" width="985" height="655" loading="lazy">
+          </a>
+          <figcaption>Original notebook output</figcaption>
+        </figure>
+        <div class="crime-copy">
+          <p class="category">Exploratory data analysis</p>
+          <h2 id="crime-title">Three counties.<br>Different patterns.</h2>
+          <p>A notebook study that compares the types of crime recorded across three English counties.</p>
+          <button class="read-more" type="button" data-open-dialog aria-label="Read more about Crime Data Analysis" aria-haspopup="dialog" aria-controls="crime-details">Read more <span aria-hidden="true">↗</span></button>
+        </div>
+        <!-- The columns are decorative. The original chart above contains the actual results. -->
+        <div class="crime-columns" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title" data-motion>
+      <div class="section-inner contact-layout">
+        <div>
+          <h2 id="contact-title">Have a question<br>worth exploring?</h2>
+          <p>I’m interested in junior data analyst roles and would like to hear about the problems your team is working on.</p>
+          <a class="contact-link" href="mailto:farhadk8552@gmail.com">Email me ↗</a>
+          <a class="github-link" href="https://github.com/FarhadK0">GitHub ↗</a>
+        </div>
+        <div class="contact-stage" aria-hidden="true">
+          <div class="envelope">
+            <div class="envelope-back"></div>
+            <div class="envelope-letter"></div>
+            <div class="envelope-pocket"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="project-dialog" id="work-profile" aria-labelledby="work-profile-title">
+    <form method="dialog">
+      <button class="dialog-close" type="submit" autofocus>Close <span aria-hidden="true">×</span></button>
+    </form>
+    <h2 id="work-profile-title">About my work</h2>
+    <h3>Web development</h3>
+    <p>I build responsive websites that help visitors find what they came for, and full-stack web apps that let people track, organise and manage information in one place.</p>
+    <h3>Data and dashboards</h3>
+    <p>I turn messy data into dashboards that make it easier to answer practical questions. What changed? Where are the biggest differences? What’s worth a closer look?</p>
+  </dialog>
+
+  <dialog class="project-dialog" id="fraud-details" aria-labelledby="fraud-details-title">
+    <form method="dialog">
+      <button class="dialog-close" type="submit" autofocus>Close <span aria-hidden="true">×</span></button>
+    </form>
+    <h2 id="fraud-details-title">Fraud Detection with Apache Spark</h2>
+    <h3>The goal</h3>
+    <p>Identify patterns that distinguish potentially fraudulent transactions in the IEEE-CIS Fraud Detection dataset.</p>
+    <h3>What I built</h3>
+    <p>I used PySpark to prepare the transaction data and Spark MLlib to compare Logistic Regression, Decision Tree and Random Forest.</p>
+    <h3>How to explore it</h3>
+    <p>The Streamlit dashboard brings together a dataset overview, fraud analysis and model comparisons. The repository contains the code and model results.</p>
+    <a class="code-link" href="https://github.com/FarhadK0/fraud-detection-apache-spark">View code on GitHub ↗</a>
+  </dialog>
+
+  <dialog class="project-dialog" id="expense-details" aria-labelledby="expense-details-title">
+    <form method="dialog">
+      <button class="dialog-close" type="submit" autofocus>Close <span aria-hidden="true">×</span></button>
+    </form>
+    <h2 id="expense-details-title">Smart Expense Tracker</h2>
+    <h3>The goal</h3>
+    <p>Give users one place to manage their expenses, plan a budget and see where their money goes.</p>
+    <h3>What I built</h3>
+    <p>I built the React interface and the Express backend, with MongoDB for storing expense records. The application includes expense management, budgeting and reporting.</p>
+    <h3>How to explore it</h3>
+    <p>Use the dashboard’s date filters to explore income, expenses and remaining balance over a selected period. Recharts visualises spending over time and across categories.</p>
+    <a class="code-link" href="https://github.com/FarhadK0/Smart-Expense-Tracker">View code on GitHub ↗</a>
+  </dialog>
+
+  <dialog class="project-dialog" id="crime-details" aria-labelledby="crime-details-title">
+    <form method="dialog">
+      <button class="dialog-close" type="submit" autofocus>Close <span aria-hidden="true">×</span></button>
+    </form>
+    <h2 id="crime-details-title">Crime Data Analysis</h2>
+    <h3>The goal</h3>
+    <p>Explore reported crime records and compare the mix of crime categories across Derbyshire, Kent and Leicestershire.</p>
+    <h3>What I built</h3>
+    <p>I used PySpark and Spark SQL to group records by county and crime type. I converted the aggregated results to Pandas and created a grouped bar chart in Matplotlib.</p>
+    <h3>How to explore it</h3>
+    <p>The repository includes two Jupyter notebooks with analysis steps and saved outputs. The featured chart shows how recorded counts vary by category and county.</p>
+    <a class="code-link" href="https://github.com/FarhadK0/crime_data_analysis">View code on GitHub ↗</a>
+  </dialog>
+
+  <dialog class="lightbox" aria-label="Project screenshot">
+    <button class="lightbox-close" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+    <img alt="">
+  </dialog>
+</body>
+</html>
